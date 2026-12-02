@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Md. Sakhawat Hossain</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border: 1px solid #ddd;
+        }
+        .header {
+            background-color: #0b6e4f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #333;
+            padding: 14px 15px;
+            font-size: 16px;
+        }
+        /* উপরের ছবি ও টাইটেল অংশ */
+        .profile-pic-cell {
+            width: 32%;
+            text-align: center;
+            background-color: #e6f4f1;
+            padding: 10px;
+        }
+        .profile-pic-cell img {
+            width: 100%;
+            max-width: 110px;
+            height: auto;
+            border-radius: 6px;
+            display: block;
+            margin: 0 auto;
+        }
+        .title-cell {
+            background-color: #d8f3dc;
+            text-align: center;
+        }
+        .title-cell h2 {
+            margin: 0;
+            color: #0b6e4f;
+            font-size: 22px;
+            letter-spacing: 0.5px;
+        }
+        .title-cell p {
+            margin: 5px 0 0;
+            color: #1b4332;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        /* টেবিলের বিভিন্ন সারির রঙ */
+        .label {
+            font-weight: bold;
+            width: 32%;
+        }
+        .row-name { background-color: #d8f3dc; }
+        .row-name .label { color: #1b4332; }
+
+        .row-inst { background-color: #fefae0; }
+        .row-inst .label { color: #b58309; }
+
+        .row-form { background-color: #fad2e1; }
+        .row-form .label { color: #9d174d; }
+
+        .row-house { background-color: #e2d4f0; }
+        .row-house .label { color: #5b21b6; }
+
+        .row-roll { background-color: #fde4cf; }
+        .row-roll .label { color: #c2410c; }
+
+        .value {
+            font-weight: 600;
+            color: #222;
+        }
+        /* My Aim অংশ */
+        .aim-section {
+            padding: 20px;
+            background-color: #ffffff;
+        }
+        .aim-section h3 {
+            color: #0b6e4f;
+            margin: 0 0 12px 0;
+            font-size: 20px;
+            display: inline-block;
+            border-bottom: 3px solid #0b6e4f;
+            padding-bottom: 3px;
+        }
+        .aim-section p {
+            color: #333;
+            line-height: 1.65;
+            font-size: 15px;
+            text-align: justify;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">School &amp; College</div>
+    
+    <table>
+        <tr>
+            <td class="profile-pic-cell">
+                <!-- নিচের লাইনে ছবির নাম rasel.jpg দেওয়া হয়েছে -->
+                <img src="rasel.jpg" alt="Md. Sakhawat Hossain">
+            </td>
+            <td class="title-cell">
+                <h2>STUDENT PROFILE</h2>
+                <p>Student Information Table</p>
+            </td>
+        </tr>
+        <tr class="row-name">
+            <td class="label">Name:</td>
+            <td class="value">Md. Sakhawat Hossain</td>
+        </tr>
+        <tr class="row-inst">
+            <td class="label">Institution:</td>
+            <td class="value">Rajshahi Cantonment Public School &amp; College</td>
+        </tr>
+        <tr class="row-form">
+            <td class="label">Form:</td>
+            <td class="value">Kadam</td>
+        </tr>
+        <tr class="row-house">
+            <td class="label">House:</td>
+            <td class="value">Teesta</td>
+        </tr>
+        <tr class="row-roll">
+            <td class="label">Roll No:</td>
+            <td class="value">130</td>
+        </tr>
+    </table>
+
+    <div class="aim-section">
+        <h3>My Aim</h3>
+        <p>
+            Above all else, my greatest dream in life is to become an honest, respected, and good human being. I want to achieve something meaningful in life through hard work, sincerity, and continuous learning, so that I can make my family proud and contribute positively to society.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
